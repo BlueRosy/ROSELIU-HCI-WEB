@@ -16,6 +16,7 @@
     "framer-motion": "^12.42.0",
     "gsap": "^3.15.0",
     "lucide-react": "^1.22.0",
+    "pdfjs-dist": "^4.10.38",
     "postprocessing": "^6.39.2",
     "react": "^19.2.7",
     "react-dom": "^19.2.7",
