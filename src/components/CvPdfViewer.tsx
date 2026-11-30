@@ -11,17 +11,18 @@ type CvPdfViewerProps = {
 
 /**
  * Renders the CV with pdf.js so browsers that download PDFs in <iframe>
- * (Chrome "Download PDFs", some Safari / mobile) still show an on-page preview.
+ * still show an on-page preview.
  */
 export default function CvPdfViewer({ src, title }: CvPdfViewerProps) {
+  const rootRef = useRef<HTMLDivElement>(null);
   const hostRef = useRef<HTMLDivElement>(null);
   const [status, setStatus] = useState<"loading" | "ok" | "error">("loading");
-  const [pageCount, setPageCount] = useState(0);
 
   useEffect(() => {
     let cancelled = false;
+    const root = rootRef.current;
     const host = hostRef.current;
-    if (!host) return;
+    if (!root || !host) return;
 
     host.replaceChildren();
     setStatus("loading");
@@ -35,8 +36,12 @@ export default function CvPdfViewer({ src, title }: CvPdfViewerProps) {
         const pdf = await loadingTask.promise;
         if (cancelled) return;
 
-        setPageCount(pdf.numPages);
-        const width = Math.min(host.clientWidth || 720, 900);
+        // Measure the visible shell, never a visually-hidden host (sr-only → 1px).
+        const measured =
+          root.clientWidth ||
+          root.parentElement?.clientWidth ||
+          720;
+        const width = Math.min(Math.max(measured, 320), 900);
 
         for (let pageNum = 1; pageNum <= pdf.numPages; pageNum += 1) {
           const page = await pdf.getPage(pageNum);
@@ -73,7 +78,7 @@ export default function CvPdfViewer({ src, title }: CvPdfViewerProps) {
   }, [src, title]);
 
   return (
-    <div className="cv-pdf-viewer">
+    <div ref={rootRef} className="cv-pdf-viewer" aria-busy={status === "loading"}>
       {status === "loading" && (
         <div className="cv-pdf-viewer__state" aria-live="polite">
           Loading CV preview…
@@ -96,8 +101,8 @@ export default function CvPdfViewer({ src, title }: CvPdfViewerProps) {
       )}
       <div
         ref={hostRef}
-        className={`cv-pdf-viewer__pages${status === "ok" ? "" : " sr-only"}`}
-        data-pages={pageCount || undefined}
+        className="cv-pdf-viewer__pages"
+        hidden={status !== "ok"}
       />
     </div>
   );
