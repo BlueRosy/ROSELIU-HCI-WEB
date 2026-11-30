@@ -19,7 +19,7 @@ export const profile = {
   heroIllustration: "/Rose-PersonalImage/h5.png",
   avatar3d: "/Rose-PersonalImage/chibi-reading.glb",
   heroParallax: "/Rose-PersonalImage/h1.png",
-  cv: "/Yanqing_Liu_CV.pdf?v=20261027b",
+  cv: "/Yanqing_Liu_CV.pdf?v=20261130",
   socials: {
     github: "https://github.com/BlueRosy",
     linkedin: "https://www.linkedin.com/in/yanqing-liu-rose",
@@ -175,6 +175,7 @@ export type ProjectType =
   | "Prototype"
   | "Tool"
   | "Design Research"
+  | "Experiment"
   | "Review";
 
 export type ProjectScreenshot = {
@@ -278,7 +279,8 @@ export const projects: Project[] = [
       "Self-reflection intervention",
     ],
     role: "Independently designed & built the platform; led pilot (n=32), field study (n=41), analysis pipelines, and 12 participant interviews.",
-    status: "DMH 2026 presented · CHI 2027 under review · journal in revision",
+    status:
+      "DMH 2026 presented · first-authored IJHCS paper in preparation · journal resubmission in preparation",
     accessType: "private",
     image: "/Mindful-Scroll/cover.jpg",
     imageFit: "contain",
@@ -307,7 +309,7 @@ export const projects: Project[] = [
     projectType: "Study",
     title: "Communication Patterns in LLM-Based Training Simulations for Student Supporters",
     shortTitle: "CoSim",
-    context: "CoSim · Pervasive HCI Group, Tsinghua University · Dr. Jie Cai",
+    context: "CoSim · Pervasive HCI Group, Tsinghua University · Prof. Jie Cai",
     question:
       "How do emotion, resistance and self-disclosure unfold in simulated conversations with students in distress, and how can these patterns inform simulation-based training?",
     blurb:
@@ -342,11 +344,11 @@ export const projects: Project[] = [
   {
     id: "misinfo-sharing",
     group: "research",
-    projectType: "Design Research",
+    projectType: "Experiment",
     title: "Designing Social Platforms to Reduce Misinformation Sharing",
     shortTitle: "Misinformation Sharing",
     context:
-      "Studio for Narrative Spaces · CityU · Prof. Ray LC & Prof. Fiona Nah (Summer Research Intern, Jun–Aug 2026)",
+      "Studio for Narrative Spaces · CityU · Prof. Ray LC & Prof. Fiona Fui-Hoon Nah (Summer Research Intern, Jun–Aug 2026)",
     question:
       "Do humorous corrective comments change how people respond to authentic and false health claims (repost, share, report or skip), and what shapes those decisions?",
     blurb:
@@ -546,9 +548,9 @@ export const publications: Publication[] = [
     authors: "Liu, Y., Zhou, W., Zhu, Y., Zhao, X., & Jin, Y.",
     title:
       "Negotiating Reflective Demand: LLM-Mediated Reflection on Everyday Short-Form Video Use.",
-    venue: "CHI 2027 — under review",
+    venue: "International Journal of Human-Computer Studies (IJHCS) — in preparation",
     year: "2027",
-    status: "Under Review",
+    status: "In Preparation",
     highlight: true,
   },
   {
@@ -564,12 +566,12 @@ export const publications: Publication[] = [
     authors: "Liu, Y., Zhu, Y., & Jin, Y.",
     title:
       "Beyond Social-Media Posts: Conversational Reflection Signals of Daily Perceived Stress and Anxiety in Short-Form Video Use.",
-    venue: "Journal manuscript — in revision for resubmission",
+    venue: "Journal manuscript — in preparation for resubmission",
     year: "2026",
-    status: "In Revision",
+    status: "In Preparation",
   },
   {
-    authors: "Wang, Y., Liu, Y., & Ray, L. C.",
+    authors: "Wang, Y., Liu, Y., & Ray LC",
     title:
       "“Like Fire Alarm Promotes Waking Up”: How Humor Can Affect User Engagement with Misinformation on Social Media.",
     venue: "CHI 2027 Late-Breaking Work — in preparation",
@@ -577,7 +579,8 @@ export const publications: Publication[] = [
     status: "In Preparation",
   },
   {
-    authors: "Deng, W., Liu, Y., Chen, Y., Zhang, H., Li, Y., Mi, H., & Yu, C.",
+    authors:
+      "Deng, W., Liu, Y., Chen, Y., Zhang, H., Li, Y., Cai, J., Mi, H., & Yu, C.",
     title:
       "LLM-Based Simulation to Support Student Academic and Life Supporters (Fudaoyuan) at Chinese Universities.",
     venue: "CHI 2027 Late-Breaking Work — in preparation",
@@ -653,34 +656,35 @@ export const about = {
    */
   /** Narrow intro column (Anna-style short measure). */
   paragraphs: [
-    "I am a Research Fellow in the Hybrid Interactive Intelligence (HII) Lab at Duke Kunshan University. My research interests lie at the intersection of human-AI interaction, multimodal sensing and adaptive systems. I study how interaction, conversational and physiological data can reveal users' momentary cognitive and emotional states, and how AI systems can adapt to them to better support people's learning, work, decision-making and well-being.",
-    "Methodologically, I combine quantitative and computational approaches, including behavioral-log analysis, NLP, topic and predictive modeling and longitudinal analysis, with qualitative thematic analysis, and I build the web platforms my studies run on.",
+    "I am a Research Fellow in the Hybrid Interactive Intelligence (HII) Lab at Duke Kunshan University. My research lies at the intersection of human-computer interaction, affective computing, and digital mental health. I study how behavioral and conversational traces, complemented by physiological measures, can help AI systems understand people's momentary cognitive and emotional states, and how these systems can adapt their support while letting people question and shape how they are understood. My primary focus is everyday mental health support, with related applications in learning, work, and decision-making.",
+    "Methodologically, I combine behavioral-log analysis, NLP, topic and predictive modeling, and longitudinal analysis with qualitative thematic analysis, and I build the web platforms my studies run on.",
   ],
   /** Wider Projects band intro — sensing/adaptation mainline + related work. */
   projectsIntro:
-    "My current projects examine how systems can sense and respond to users' momentary states, from short-form video logs and reflection dialogues that reveal stress and anxiety to physiological indicators of learner states for adaptive learning. Related work studies supportive communication in counseling simulations and how comments shape responses to misinformation.",
+    "My current projects examine how systems can sense and respond to users' momentary states for everyday mental health support, from short-form video logs and reflection dialogues that reveal stress and anxiety to physiological indicators of learner states for adaptive learning. Related work studies supportive communication in counseling simulations and how comments shape responses to misinformation. Newer explorations include a DBT-informed parent-child support platform and nostalgia short-form video with reflective chatbots.",
   topics: [
-    "human-AI interaction",
-    "multimodal sensing",
-    "adaptive systems",
-    "learning, work, decision-making and well-being",
+    "human-computer interaction",
+    "affective computing",
+    "digital mental health",
+    "everyday mental health support",
+    "learning, work, and decision-making",
   ] as const,
   seekingLine:
-    "I am applying for PhD programs in HCI and Information Systems, where I hope to study how sensing users' states can help AI systems support, rather than replace, human thinking.",
+    "I am applying to PhD programs in HCI and related fields for Fall 2027.",
   /** @deprecated Removed from UI; kept briefly for legacy imports. */
   lookingForward: "",
   intro:
-    "My research lies at the intersection of human-AI interaction, multimodal sensing, and adaptive systems.",
+    "My research lies at the intersection of human-computer interaction, affective computing, and digital mental health.",
   mobileGoal: "",
   researchInterest: "",
   researchAreas: [
-    "Human-AI interaction",
-    "Multimodal sensing",
-    "Adaptive systems",
-    "Learning & well-being",
+    "Human-computer interaction",
+    "Affective computing",
+    "Digital mental health",
+    "Adaptive support systems",
   ] as const,
   phdAreas:
-    "HCI · Human-AI interaction · Multimodal sensing · Adaptive systems",
+    "HCI · Affective computing · Digital mental health · Adaptive systems",
   methods: [
     "Survey & behavioral-log analysis",
     "NLP / topic & predictive modeling",
@@ -1107,21 +1111,28 @@ export const journey: JourneyStop[] = [
     period: "2025 – 2026",
     title: "Graduate Certificate in IT, UNSW",
     detail:
-      "Exit award from the Master of IT. Interactive design, data structures, and web front-end. GPA 90.3 / High Distinction.",
+      "Exit award from the Master of IT. Interactive design, data structures, and web front-end. GPA 91.625 / 100, High Distinction.",
   },
   {
     place: "Beijing, China",
-    period: "Sep 2025 – Present",
+    period: "Sep 2025 – Jun 2026",
     title: "Research Collaborator, Pervasive HCI Group, Tsinghua",
     detail:
-      "CoSim dialogue-log analysis for university student supporters (Fudaoyuan) with Dr. Jie Cai; co-authoring CHI 2027 Late-Breaking Work.",
+      "CoSim dialogue-log analysis for university student supporters (Fudaoyuan) with Prof. Jie Cai; co-authoring CHI 2027 Late-Breaking Work.",
   },
   {
     place: "Kunshan, China",
     period: "Feb 2026 – Present",
     title: "Research Fellow, HII Lab, Duke Kunshan University",
     detail:
-      "Lead Mindful Scroll (Prof. Yucheng Jin): short-form video platform, 14-day field study (n=41), LLM-mediated reflection, and stress/anxiety signal modeling toward CHI 2027.",
+      "Lead Mindful Scroll (Prof. Yucheng Jin): short-form video platform, 14-day field study (n=41), LLM-mediated reflection, and stress/anxiety signal modeling; first-authored IJHCS paper in preparation.",
+  },
+  {
+    place: "Kunshan, China",
+    period: "Oct 2026 – Present",
+    title: "Teaching Assistant, STATS 402, Duke Kunshan University",
+    detail:
+      "Interdisciplinary Data Analysis: review student research proposals, flag model-only designs, and help refine research questions.",
   },
   {
     place: "Hong Kong, China",
@@ -1134,7 +1145,7 @@ export const journey: JourneyStop[] = [
   {
     place: "Singapore",
     period: "Sep 2026 – Present",
-    title: "Research Collaborator, SMU (Prof. Fiona Nah)",
+    title: "Research Collaborator, SMU (Prof. Fiona Fui-Hoon Nah)",
     detail:
       "Lead a scoping review of physiological learner-state indicators for adaptive learning support. HCII 2027 proposal accepted; full paper in preparation.",
   },
@@ -1144,7 +1155,7 @@ export type NewsItem = {
   date: string;
   title?: string;
   text: string;
-  tag?: "Talk" | "Paper" | "Role" | "Award" | "Manuscript" | "Planned";
+  tag?: "Talk" | "Paper" | "Proposal" | "Role" | "Award" | "Manuscript" | "Planned";
   featured?: boolean;
   /** When true, skip CompactNews recent window (e.g. far book deadlines). */
   hideFromRecent?: boolean;
@@ -1155,27 +1166,34 @@ export const news: NewsItem[] = [
     date: "Oct 2026",
     title: "HCII 2027 proposal accepted",
     text: "Scoping review proposal on physiological learner-state indicators for adaptive learning accepted at HCII 2027. Full paper in preparation.",
-    tag: "Paper",
+    tag: "Proposal",
     featured: true,
   },
   {
-    date: "Sep 2026",
-    title: "CHI 2027 paper under review",
-    text: "Designing an LLM-mediated reflection chatbot for everyday short-form video use, with negotiable timing, depth, interpretive authority, and evaluation.",
+    date: "Oct 2026",
+    title: "Teaching Assistant, STATS 402",
+    text: "Started TA for Interdisciplinary Data Analysis at Duke Kunshan University.",
+    tag: "Role",
+    featured: true,
+  },
+  {
+    date: "Oct 2026",
+    title: "Preparing Mindful Scroll for IJHCS",
+    text: "First-authored full paper on negotiable LLM-mediated reflection after CHI 2027 rejection; companion journal manuscript in preparation for resubmission.",
     tag: "Manuscript",
+    featured: true,
+  },
+  {
+    date: "Oct 2026",
+    title: "Exploring new support prototypes",
+    text: "Early work on a DBT-informed parent-child platform and nostalgia short-form video with reflective chatbots.",
+    tag: "Planned",
     featured: true,
   },
   {
     date: "Sep 2026",
     title: "DMH book chapter under review",
     text: "Scrolling logs and use-specific appraisals as candidate stress/anxiety signals.",
-    tag: "Manuscript",
-    featured: true,
-  },
-  {
-    date: "Aug 2026",
-    title: "Journal manuscript in revision",
-    text: "Conversational reflection signals of daily perceived stress and anxiety in short-form video use.",
     tag: "Manuscript",
     featured: true,
   },
@@ -1196,7 +1214,7 @@ export const news: NewsItem[] = [
   {
     date: "Jun 2026",
     title: "CityU summer research intern",
-    text: "Studio for Narrative Spaces with Prof. Ray LC and Prof. Fiona Nah.",
+    text: "Studio for Narrative Spaces with Prof. Ray LC and Prof. Fiona Fui-Hoon Nah.",
     tag: "Role",
     featured: true,
   },
@@ -1209,7 +1227,7 @@ export const news: NewsItem[] = [
   {
     date: "Sep 2025",
     title: "Joined Tsinghua Pervasive HCI",
-    text: "Research collaborator on CoSim with Dr. Jie Cai.",
+    text: "Research collaborator on CoSim with Prof. Jie Cai.",
     tag: "Role",
   },
   {

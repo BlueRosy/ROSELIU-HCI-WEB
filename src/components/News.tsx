@@ -12,6 +12,7 @@ import { Reveal, SectionHeading } from "./primitives";
 const TAG_TONE: Record<NonNullable<NewsItem["tag"]>, string> = {
   Talk: "border-primary/40 bg-primary/10 text-primary-deep",
   Paper: "border-accent/40 bg-accent/10 text-accent-deep",
+  Proposal: "border-accent/40 bg-accent/10 text-accent-deep",
   Role: "border-border bg-slate/5 text-slate",
   Award: "border-primary/40 bg-primary/10 text-primary-deep",
   Manuscript: "border-accent/30 bg-accent/5 text-accent-deep",

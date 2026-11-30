@@ -21,11 +21,18 @@ export default function CompactNews({ bare = false }: CompactNewsProps) {
         item.featured ||
         item.tag === "Planned" ||
         item.tag === "Paper" ||
+        item.tag === "Proposal" ||
         isWithinRecentMonths(item.date, 8),
     )
     .sort((a, b) => {
       const rank = (tag?: string) =>
-        tag === "Paper" ? 0 : tag === "Manuscript" ? 1 : tag === "Planned" ? 3 : 2;
+        tag === "Paper" || tag === "Proposal"
+          ? 0
+          : tag === "Manuscript"
+            ? 1
+            : tag === "Planned"
+              ? 3
+              : 2;
       const rd = rank(a.tag) - rank(b.tag);
       if (rd !== 0) return rd;
       return compareDateDesc(a.date, b.date);
