@@ -1163,10 +1163,10 @@ export type NewsItem = {
 
 export const news: NewsItem[] = [
   {
-    date: "Oct 2026",
-    title: "HCII 2027 proposal accepted",
-    text: "Scoping review proposal on physiological learner-state indicators for adaptive learning accepted at HCII 2027. Full paper in preparation.",
-    tag: "Proposal",
+    date: "Nov 2026",
+    title: "Exploring new support prototypes",
+    text: "Early work on a DBT-informed parent-child platform and nostalgia short-form video with reflective chatbots.",
+    tag: "Planned",
     featured: true,
   },
   {
@@ -1179,15 +1179,15 @@ export const news: NewsItem[] = [
   {
     date: "Oct 2026",
     title: "Preparing Mindful Scroll for IJHCS",
-    text: "First-authored full paper on negotiable LLM-mediated reflection after CHI 2027 rejection; companion journal manuscript in preparation for resubmission.",
+    text: "First-authored full paper on negotiable LLM-mediated reflection in preparation for IJHCS; companion journal manuscript in preparation for resubmission.",
     tag: "Manuscript",
     featured: true,
   },
   {
     date: "Oct 2026",
-    title: "Exploring new support prototypes",
-    text: "Early work on a DBT-informed parent-child platform and nostalgia short-form video with reflective chatbots.",
-    tag: "Planned",
+    title: "HCII 2027 proposal accepted",
+    text: "Scoping review proposal on physiological learner-state indicators for adaptive learning accepted at HCII 2027. Full paper in preparation.",
+    tag: "Proposal",
     featured: true,
   },
   {
