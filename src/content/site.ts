@@ -657,7 +657,7 @@ export const about = {
   /** Narrow intro column (Anna-style short measure). */
   paragraphs: [
     "I am a Research Fellow in the Hybrid Interactive Intelligence (HII) Lab at Duke Kunshan University. My research lies at the intersection of human-computer interaction, affective computing, and digital mental health. I study how behavioral and conversational traces, complemented by physiological measures, can help AI systems understand people's momentary cognitive and emotional states, and how these systems can adapt their support while letting people question and shape how they are understood. My primary focus is everyday mental health support, with related applications in learning, work, and decision-making.",
-    "Methodologically, I combine behavioral-log analysis, NLP, topic and predictive modeling, and longitudinal analysis with qualitative thematic analysis, and I build the web platforms my studies run on.",
+    "Methodologically, I combine quantitative and computational approaches, including behavioral-log analysis, NLP, topic and predictive modeling and longitudinal analysis, with qualitative thematic analysis, and I build the web platforms my studies run on.",
   ],
   /** Wider Projects band intro — sensing/adaptation mainline + related work. */
   projectsIntro:
