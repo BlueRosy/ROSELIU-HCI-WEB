@@ -525,6 +525,12 @@ export type Publication = {
   highlight?: boolean;
 };
 
+/**
+ * Author-curated order (not auto-sorted by year/status):
+ * HCII → Mindful Scroll cluster → other manuscripts.
+ * Mindful Scroll stays together: flagship journal → companion journal →
+ * book chapter → conference presentation.
+ */
 export const publications: Publication[] = [
   {
     authors: "Liu, Y.",
@@ -533,15 +539,6 @@ export const publications: Publication[] = [
     venue: "HCI International 2027 (HCII 2027), Springer — proposal accepted; full paper in preparation",
     year: "2027",
     status: "Accepted",
-    highlight: true,
-  },
-  {
-    authors: "Liu, Y.",
-    title:
-      "Mindful-Scroll: Linking Interaction Logs to Self-Reported Mental Health and Well-Being, and In-App Interventions.",
-    venue: "Digital Mental Health International Conference (DMH), Hong Kong — Jun 2026",
-    year: "2026",
-    status: "Presentation",
     highlight: true,
   },
   {
@@ -556,6 +553,15 @@ export const publications: Publication[] = [
   {
     authors: "Liu, Y., Zhu, Y., & Jin, Y.",
     title:
+      "Beyond Social-Media Posts: Conversational Reflection Signals of Daily Perceived Stress and Anxiety in Short-Form Video Use.",
+    venue: "Journal manuscript — in preparation for resubmission",
+    year: "2026",
+    status: "In Preparation",
+    highlight: true,
+  },
+  {
+    authors: "Liu, Y., Zhu, Y., & Jin, Y.",
+    title:
       "Exploring Candidate Signals of Perceived Stress and Anxiety in Short-Form Video Use: Scrolling Logs and Use-Specific Appraisals.",
     venue:
       "DMH Conference Book: Maximizing the Real-World Potential of Digital Mental Health, Springer Nature — under review",
@@ -563,12 +569,12 @@ export const publications: Publication[] = [
     status: "Under Review",
   },
   {
-    authors: "Liu, Y., Zhu, Y., & Jin, Y.",
+    authors: "Liu, Y.",
     title:
-      "Beyond Social-Media Posts: Conversational Reflection Signals of Daily Perceived Stress and Anxiety in Short-Form Video Use.",
-    venue: "Journal manuscript — in preparation for resubmission",
+      "Mindful-Scroll: Linking Interaction Logs to Self-Reported Mental Health and Well-Being, and In-App Interventions.",
+    venue: "Digital Mental Health International Conference (DMH), Hong Kong — Jun 2026",
     year: "2026",
-    status: "In Preparation",
+    status: "Presentation",
   },
   {
     authors: "Wang, Y., Liu, Y., & Ray LC",
