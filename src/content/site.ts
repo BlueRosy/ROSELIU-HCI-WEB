@@ -661,7 +661,7 @@ export const about = {
   ],
   /** Wider Projects band intro — sensing/adaptation mainline + related work. */
   projectsIntro:
-    "My current projects examine how systems can sense and respond to users' momentary states for everyday mental health support, from short-form video logs and reflection dialogues that reveal stress and anxiety to physiological indicators of learner states for adaptive learning. Related work studies supportive communication in counseling simulations and how comments shape responses to misinformation. Newer explorations include a DBT-informed parent-child support platform and nostalgia short-form video with reflective chatbots.",
+    "My current projects examine how systems can sense and respond to users' momentary states for everyday mental health support, from short-form video logs and reflection dialogues that reveal stress and anxiety to physiological indicators of learner states for adaptive learning. Related work studies supportive communication in counseling simulations and how comments shape responses to misinformation. Newer explorations include a DBT-informed parent-child support platform, a nostalgia short-form video experience, and a reflective-chatbot field study.",
   topics: [
     "human-computer interaction",
     "affective computing",
@@ -1165,7 +1165,7 @@ export const news: NewsItem[] = [
   {
     date: "Nov 2026",
     title: "Exploring new support prototypes",
-    text: "Early work on a DBT-informed parent-child platform and nostalgia short-form video with reflective chatbots.",
+    text: "Early work on a DBT-informed parent-child platform, a nostalgia short-form video experience, and a reflective-chatbot field study.",
     tag: "Planned",
     featured: true,
   },
