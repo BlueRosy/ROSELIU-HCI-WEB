@@ -11,7 +11,7 @@ type CvPdfViewerProps = {
 
 /**
  * Renders the CV with pdf.js so browsers that download PDFs in <iframe>
- * still show an on-page preview.
+ * still show an on-page preview. Uses devicePixelRatio for Retina sharpness.
  */
 export default function CvPdfViewer({ src, title }: CvPdfViewerProps) {
   const rootRef = useRef<HTMLDivElement>(null);
@@ -36,24 +36,27 @@ export default function CvPdfViewer({ src, title }: CvPdfViewerProps) {
         const pdf = await loadingTask.promise;
         if (cancelled) return;
 
-        // Measure the visible shell, never a visually-hidden host (sr-only → 1px).
+        // Measure the visible shell, never a visually-hidden host.
         const measured =
           root.clientWidth ||
           root.parentElement?.clientWidth ||
           720;
-        const width = Math.min(Math.max(measured, 320), 900);
+        const cssWidth = Math.min(Math.max(measured, 320), 900);
+        const outputScale = Math.min(window.devicePixelRatio || 1, 3);
 
         for (let pageNum = 1; pageNum <= pdf.numPages; pageNum += 1) {
           const page = await pdf.getPage(pageNum);
           if (cancelled) return;
 
           const unscaled = page.getViewport({ scale: 1 });
-          const scale = width / unscaled.width;
-          const viewport = page.getViewport({ scale: Math.min(scale, 2) });
+          const cssScale = cssWidth / unscaled.width;
+          const viewport = page.getViewport({ scale: cssScale });
 
           const canvas = document.createElement("canvas");
-          canvas.width = Math.floor(viewport.width);
-          canvas.height = Math.floor(viewport.height);
+          canvas.width = Math.floor(viewport.width * outputScale);
+          canvas.height = Math.floor(viewport.height * outputScale);
+          canvas.style.width = `${Math.floor(viewport.width)}px`;
+          canvas.style.height = `${Math.floor(viewport.height)}px`;
           canvas.className = "cv-pdf-page";
           canvas.setAttribute("role", "img");
           canvas.setAttribute("aria-label", `${title}, page ${pageNum}`);
@@ -61,7 +64,23 @@ export default function CvPdfViewer({ src, title }: CvPdfViewerProps) {
           const ctx = canvas.getContext("2d");
           if (!ctx) throw new Error("Canvas unsupported");
 
-          await page.render({ canvasContext: ctx, viewport }).promise;
+          const transform =
+            outputScale !== 1
+              ? ([outputScale, 0, 0, outputScale, 0, 0] as [
+                  number,
+                  number,
+                  number,
+                  number,
+                  number,
+                  number,
+                ])
+              : undefined;
+
+          await page.render({
+            canvasContext: ctx,
+            viewport,
+            transform,
+          }).promise;
           if (cancelled) return;
           host.appendChild(canvas);
         }
