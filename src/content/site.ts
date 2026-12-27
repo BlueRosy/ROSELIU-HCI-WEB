@@ -19,7 +19,7 @@ export const profile = {
   heroIllustration: "/Rose-PersonalImage/h5.png",
   avatar3d: "/Rose-PersonalImage/chibi-reading.glb",
   heroParallax: "/Rose-PersonalImage/h1.png",
-  cv: "/Yanqing_Liu_CV.pdf?v=20261201",
+  cv: "/Yanqing_Liu_CV.pdf?v=20261227",
   socials: {
     github: "https://github.com/BlueRosy",
     linkedin: "https://www.linkedin.com/in/yanqing-liu-rose",
@@ -240,7 +240,7 @@ export const projects: Project[] = [
       "Evidence synthesis",
     ],
     role: "Lead author; designed protocol and iteratively tested Scopus search; ran a 200-record screening pilot.",
-    status: "HCII 2027 proposal accepted · full paper in preparation",
+    status: "HCII 2027 accepted · full paper in preparation",
     accessType: "private",
     image: "/projects/sensing-adaptation.png",
     imageFit: "contain",
@@ -280,7 +280,7 @@ export const projects: Project[] = [
     ],
     role: "Independently designed & built the platform; led pilot (n=32), field study (n=41), analysis pipelines, and 12 participant interviews.",
     status:
-      "DMH 2026 presented · first-authored IJHCS paper in preparation · journal resubmission in preparation",
+      "DMH 2026 Conference Book chapter accepted · CHI 2027 Late-Breaking Work in preparation",
     accessType: "private",
     image: "/Mindful-Scroll/cover.jpg",
     imageFit: "contain",
@@ -528,51 +528,42 @@ export type Publication = {
 /**
  * Author-curated order (not auto-sorted by year/status):
  * HCII → Mindful Scroll cluster → other manuscripts.
- * Mindful Scroll stays together: flagship journal → companion journal →
- * book chapter → conference presentation.
+ * Mindful Scroll stays together: accepted book chapter → CHI LBW → conference talk.
  */
 export const publications: Publication[] = [
   {
     authors: "Liu, Y.",
     title:
       "From Sensing to Adaptation: A Scoping Review of Physiological Indicators of Learner States for Adaptive Learning Support.",
-    venue: "HCI International 2027 (HCII 2027), Springer — proposal accepted; full paper in preparation",
+    venue: "HCI International 2027 (HCII 2027), Springer, accepted; full paper in preparation",
     year: "2027",
     status: "Accepted",
     highlight: true,
   },
   {
-    authors: "Liu, Y., Zhou, W., Zhu, Y., Zhao, X., & Jin, Y.",
+    authors: "Liu, Y. & Jin, Y.",
     title:
-      "Negotiating Reflective Demand: LLM-Mediated Reflection on Everyday Short-Form Video Use.",
-    venue: "International Journal of Human-Computer Studies (IJHCS) — in preparation",
+      "Exploring Candidate Signals of Perceived Stress and Anxiety in Short-Form Video Use: Scrolling Logs and Use-Specific Appraisals.",
+    venue:
+      "DMH 2026 Conference Book: Maximizing the Real-World Potential of Digital Mental Health, Atlantis Press (Springer Nature)",
+    year: "2026",
+    status: "Accepted",
+    highlight: true,
+  },
+  {
+    authors: "Liu, Y., Zhu, Y., & Jin, Y.",
+    title:
+      "When Regret Arrives Unbidden: Exploring LLM-Initiated Reflection After Short-Form Video Use.",
+    venue: "CHI 2027 Late-Breaking Work, in preparation",
     year: "2027",
     status: "In Preparation",
     highlight: true,
   },
   {
-    authors: "Liu, Y., Zhu, Y., & Jin, Y.",
-    title:
-      "Beyond Social-Media Posts: Conversational Reflection Signals of Daily Perceived Stress and Anxiety in Short-Form Video Use.",
-    venue: "Journal manuscript — in preparation for resubmission",
-    year: "2026",
-    status: "In Preparation",
-    highlight: true,
-  },
-  {
-    authors: "Liu, Y., Zhu, Y., & Jin, Y.",
-    title:
-      "Exploring Candidate Signals of Perceived Stress and Anxiety in Short-Form Video Use: Scrolling Logs and Use-Specific Appraisals.",
-    venue:
-      "DMH Conference Book: Maximizing the Real-World Potential of Digital Mental Health, Springer Nature — under review",
-    year: "2026",
-    status: "Under Review",
-  },
-  {
     authors: "Liu, Y.",
     title:
       "Mindful-Scroll: Linking Interaction Logs to Self-Reported Mental Health and Well-Being, and In-App Interventions.",
-    venue: "Digital Mental Health International Conference (DMH), Hong Kong — Jun 2026",
+    venue: "Digital Mental Health International Conference (DMH), Hong Kong, Jun 2026",
     year: "2026",
     status: "Presentation",
   },
@@ -580,7 +571,7 @@ export const publications: Publication[] = [
     authors: "Wang, Y., Liu, Y., & Ray LC",
     title:
       "“Like Fire Alarm Promotes Waking Up”: How Humor Can Affect User Engagement with Misinformation on Social Media.",
-    venue: "CHI 2027 Late-Breaking Work — in preparation",
+    venue: "CHI 2027 Late-Breaking Work, in preparation",
     year: "2027",
     status: "In Preparation",
   },
@@ -588,8 +579,8 @@ export const publications: Publication[] = [
     authors:
       "Deng, W., Liu, Y., Chen, Y., Zhang, H., Li, Y., Cai, J., Mi, H., & Yu, C.",
     title:
-      "LLM-Based Simulation to Support Student Academic and Life Supporters (Fudaoyuan) at Chinese Universities.",
-    venue: "CHI 2027 Late-Breaking Work — in preparation",
+      "CoSim: Identifying Communication Patterns and Skill Development for Fudaoyuan at Chinese Universities.",
+    venue: "CHI 2027 Late-Breaking Work, in preparation",
     year: "2027",
     status: "In Preparation",
   },
@@ -1131,14 +1122,14 @@ export const journey: JourneyStop[] = [
     period: "Feb 2026 – Present",
     title: "Research Fellow, HII Lab, Duke Kunshan University",
     detail:
-      "Lead Mindful Scroll (Prof. Yucheng Jin): short-form video platform, 14-day field study (n=41), LLM-mediated reflection, and stress/anxiety signal modeling; first-authored IJHCS paper in preparation.",
+      "Lead Mindful Scroll (Prof. Yucheng Jin): short-form video platform, 14-day field study (n=41), LLM-mediated reflection, and stress/anxiety signal modeling; first-authored DMH 2026 Conference Book chapter accepted, CHI 2027 Late-Breaking Work in preparation.",
   },
   {
     place: "Kunshan, China",
-    period: "Oct 2026 – Present",
+    period: "Oct 2026 – Dec 2026",
     title: "Teaching Assistant, STATS 402, Duke Kunshan University",
     detail:
-      "Interdisciplinary Data Analysis: review student research proposals, flag model-only designs, and help refine research questions.",
+      "Interdisciplinary Data Analysis: reviewed student research proposals, flagged model-only designs, and helped refine research questions.",
   },
   {
     place: "Hong Kong, China",
@@ -1153,7 +1144,7 @@ export const journey: JourneyStop[] = [
     period: "Sep 2026 – Present",
     title: "Research Collaborator, SMU (Prof. Fiona Fui-Hoon Nah)",
     detail:
-      "Lead a scoping review of physiological learner-state indicators for adaptive learning support. HCII 2027 proposal accepted; full paper in preparation.",
+      "Lead a scoping review of physiological learner-state indicators for adaptive learning support. HCII 2027 paper accepted; full paper in preparation.",
   },
 ];
 
@@ -1169,6 +1160,27 @@ export type NewsItem = {
 
 export const news: NewsItem[] = [
   {
+    date: "Dec 2026",
+    title: "HCII 2027 paper accepted",
+    text: "Scoping review of physiological learner-state indicators for adaptive learning accepted at HCII 2027. Full paper in preparation.",
+    tag: "Paper",
+    featured: true,
+  },
+  {
+    date: "Dec 2026",
+    title: "DMH 2026 book chapter accepted",
+    text: "First-authored chapter on scrolling logs and use-specific appraisals accepted in the DMH 2026 Conference Book.",
+    tag: "Paper",
+    featured: true,
+  },
+  {
+    date: "Dec 2026",
+    title: "Preparing Mindful Scroll CHI LBW",
+    text: "First-authored Late-Breaking Work on LLM-initiated reflection after short-form video use in preparation for CHI 2027.",
+    tag: "Manuscript",
+    featured: true,
+  },
+  {
     date: "Nov 2026",
     title: "Exploring new support prototypes",
     text: "Early work on a DBT-informed parent-child platform, a nostalgia short-form video experience, and a reflective-chatbot field study.",
@@ -1180,13 +1192,6 @@ export const news: NewsItem[] = [
     title: "Teaching Assistant, STATS 402",
     text: "Started TA for Interdisciplinary Data Analysis at Duke Kunshan University.",
     tag: "Role",
-    featured: true,
-  },
-  {
-    date: "Oct 2026",
-    title: "Preparing Mindful Scroll for IJHCS",
-    text: "First-authored full paper on negotiable LLM-mediated reflection in preparation for IJHCS; companion journal manuscript in preparation for resubmission.",
-    tag: "Manuscript",
     featured: true,
   },
   {
