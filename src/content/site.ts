@@ -240,7 +240,7 @@ export const projects: Project[] = [
       "Evidence synthesis",
     ],
     role: "Lead author; designed protocol and iteratively tested Scopus search; ran a 200-record screening pilot.",
-    status: "HCII 2027 accepted · full paper in preparation",
+    status: "HCII 2027 accepted",
     accessType: "private",
     image: "/projects/sensing-adaptation.png",
     imageFit: "contain",
@@ -535,7 +535,7 @@ export const publications: Publication[] = [
     authors: "Liu, Y.",
     title:
       "From Sensing to Adaptation: A Scoping Review of Physiological Indicators of Learner States for Adaptive Learning Support.",
-    venue: "HCI International 2027 (HCII 2027), Springer, accepted; full paper in preparation",
+    venue: "HCI International 2027 (HCII 2027), Springer",
     year: "2027",
     status: "Accepted",
     highlight: true,
@@ -1144,7 +1144,7 @@ export const journey: JourneyStop[] = [
     period: "Sep 2026 – Present",
     title: "Research Collaborator, SMU (Prof. Fiona Fui-Hoon Nah)",
     detail:
-      "Lead a scoping review of physiological learner-state indicators for adaptive learning support. HCII 2027 paper accepted; full paper in preparation.",
+      "Lead a scoping review of physiological learner-state indicators for adaptive learning support. HCII 2027 paper accepted.",
   },
 ];
 
@@ -1162,7 +1162,7 @@ export const news: NewsItem[] = [
   {
     date: "Dec 2026",
     title: "HCII 2027 paper accepted",
-    text: "Scoping review of physiological learner-state indicators for adaptive learning accepted at HCII 2027. Full paper in preparation.",
+    text: "Scoping review of physiological learner-state indicators for adaptive learning accepted at HCII 2027.",
     tag: "Paper",
     featured: true,
   },
@@ -1197,7 +1197,7 @@ export const news: NewsItem[] = [
   {
     date: "Oct 2026",
     title: "HCII 2027 proposal accepted",
-    text: "Scoping review proposal on physiological learner-state indicators for adaptive learning accepted at HCII 2027. Full paper in preparation.",
+    text: "Scoping review proposal on physiological learner-state indicators for adaptive learning accepted at HCII 2027.",
     tag: "Proposal",
     featured: true,
   },
